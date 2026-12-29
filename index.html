@@ -78,7 +78,14 @@
 </style>
 </head>
 <body>
-<header class="topbar"><div class="inner"><span class="brand">Xgo Smart Glasses</span><span class="version">v1.5.2 Professional &middot; US$49</span></div></header>
+<header class="topbar"><div class="inner"><span class="brand">Xgo Smart Glasses</span><span class="version">v1.5.2 Professional &middot; US$49</span></div><section id="xgo-subscribe" aria-label="Subscribe with Stripe or PayPal" style="max-width:960px;margin:14px auto;padding:14px 16px;border:1px solid rgba(255,201,71,.55);border-radius:16px;background:rgba(10,22,40,.88);color:#eef6ff;text-align:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+<a href="https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00" target="_blank" rel="noopener noreferrer" data-xgo-payment-provider="stripe" title="Subscribe safely on Stripe — A$20/month" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#635bff;color:#fff;font-weight:800;cursor:pointer;opacity:1;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;box-sizing:border-box">💳 Subscribe with Stripe — A$20/month</a>
+<button type="button" disabled aria-disabled="true" data-xgo-payment-provider="paypal" title="PayPal subscription checkout is being set up" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#ffc439;color:#111;font-weight:800;cursor:not-allowed;opacity:.75">🅿️ Subscribe with PayPal — A$20/month</button>
+</div>
+<p style="margin:10px 0 0;font-size:13px;line-height:1.45;color:#cfe3ff">Subscription only — software package + app included in the A$20/month subscription. Stripe checkout is live — tap Subscribe with Stripe to pay safely on Stripe. PayPal checkout is still being set up, so that button is not live yet and takes no payment. Pay only on Stripe checkout (or PayPal once live) — never by bank transfer, gift card or code — and cancel any time with Stripe or PayPal. No card details are entered in this app.</p>
+</section>
+</header>
 <div class="wrap">
   <nav class="nav" aria-label="Sections">
     <button id="nav-display" type="button" class="active">Display</button>
@@ -207,7 +214,7 @@
   <p class="note"><strong>What this is:</strong> in a full glasses app, the buttons above would be voice commands, the weather and directions would come from live services, and “take a photo” would use the glasses camera. See README.md and VOICE_COMMANDS.md for how a developer would adapt this.</p>
   <p class="note"><strong>Blind Mode:</strong> a spoken, large-text mode for people who are blind or have low vision. It describes sample scenes out loud — for example “a person is in front of you” or “a doorway is ahead” — and never identifies anyone by name. No camera, no face recognition, no real people. See BLIND_MODE.md.</p>
   <p class="note"><strong>PIN unlock:</strong> the glasses start locked. Enter the PIN <strong>1234</strong> to unlock. This is a PIN lock only — there is <strong>no biometric scanner</strong> (no fingerprint, face or iris), and no biometric data is collected or stored. See BIOMETRIC_NOTE.md.</p>
-  <p class="footer">Xgo Smart Glasses Software Starter &middot; v1.5.2 Professional &middot; US$49 one-off &middot; No glasses hardware, camera, microphone, GPS or account is used. No face recognition, no biometric data, no identification of any person. See README.md, PROFESSIONAL.md, BLIND_MODE.md and BIOMETRIC_NOTE.md.</p>
+  <p class="footer">Xgo Smart Glasses Software Starter &middot; v1.5.2 Professional &middot; US$49 subscription &middot; No glasses hardware, camera, microphone, GPS or account is used. No face recognition, no biometric data, no identification of any person. See README.md, PROFESSIONAL.md, BLIND_MODE.md and BIOMETRIC_NOTE.md.</p>
   <p class="note"><strong>Privacy:</strong> this app asks for no camera, microphone, location or account access, and sends nothing anywhere. It runs entirely in your browser. Notes and the timer are kept only in this page — closing the tab clears them.</p>
   </div>
   <section id="screen-help" class="screen" style="display:none">
@@ -229,7 +236,7 @@
   </section>
   <section id="screen-privacy" class="screen" style="display:none">
     <h2>Privacy</h2>
-    <p>Xgo Smart Glasses needs <strong>no account, no sign-in and no subscription</strong>.</p>
+    <p>Xgo Smart Glasses needs <strong>no account, no sign-in and subscription only</strong>.</p>
     <ul>
       <li><strong>No camera, microphone, GPS or account is used.</strong></li>
       <li><strong>No tracking:</strong> nothing you say, type or tap is sent anywhere.</li>
